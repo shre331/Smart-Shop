@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Checkout | SmartShop</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="checkout-container">
+      <!-- LEFT: FORM -->
+      <div class="checkout-form">
+        <h2>Checkout</h2>
+
+        <form onsubmit="placeOrder(event)">
+          <input type="text" placeholder="Full Name" required />
+          <input type="text" placeholder="Mobile Number" required />
+          <input type="text" placeholder="Address" required />
+          <input type="text" placeholder="City" required />
+          <input type="text" placeholder="Pincode" required />
+
+          <button type="submit">Place Order</button>
+        </form>
+      </div>
+
+      <!-- RIGHT: SUMMARY -->
+      <div class="checkout-summary">
+        <h3>Order Summary</h3>
+
+        <div id="summaryItems"></div>
+
+        <hr />
+
+        <p><strong>Total:</strong> ₹<span id="summaryTotal">0</span></p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

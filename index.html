@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>SmartShop</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <h2 class="logo">🛍 SmartShop</h2>
+
+      <input type="text" id="search" placeholder="Search products..." />
+
+      <a href="cart.html" class="cart-link">
+        🛒 Cart <span id="cartCount">0</span>
+      </a>
+
+      <button onclick="toggleTheme()">🌙</button>
+    </header>
+
+    <div class="filter">
+      <button onclick="filter('all')" class="active">All</button>
+      <button onclick="filter('clothing')">Men</button>
+      <button onclick="filter('women')">Women</button>
+      <button onclick="filter('footwear')">Footwear</button>
+      <button onclick="filter('electronics')">Electronics</button>
+      <button onclick="filter('accessories')">Accessories</button>
+    </div>
+
+    <div style="text-align: center; margin-bottom: 20px">
+      <select onchange="sortProducts(this.value)">
+        <option value="">Sort By</option>
+        <option value="low">Price: Low → High</option>
+        <option value="high">Price: High → Low</option>
+      </select>
+    </div>
+
+    <section class="products" id="products"></section>
+
+    <div id="quickModal" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal()">×</span>
+        <img id="modalImg" />
+        <h3 id="modalName"></h3>
+        <p id="modalPrice"></p>
+        <button id="modalAddBtn">Add to Cart</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
